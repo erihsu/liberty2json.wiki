@@ -1,4 +1,3 @@
-Welcome to the liberty2json wiki!
 This page introduce two major usage of liberty2json, including using as standalone CLI(command line interface) and as binary package.
 
 ## CLI
