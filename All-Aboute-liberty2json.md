@@ -30,6 +30,10 @@ let data:Liberty = ...
 let cell = data.ffs[name];
 // index cell pin by name
 let pin = cell["pin"][pin_name];
+// index cell power&ground pin
+let pg_pin = cell["pg_pin"];
+// index ff definition, not parsed currently
+let ff = cell["ff"];
 // index cell pin timing and power
 let pin_timing = pin["timing"];
 let pin_power = pin["internal_power"];
